@@ -1,0 +1,60 @@
+body {
+  margin: 0px 0px;
+}
+.showCaseImages {
+  height: 160px;
+  width: 138px;
+  margin: 20px 20px;
+}
+.showCaseText {
+  margin-top: 0px;
+  margin-left: 20px;
+  margin-right: 20px;
+  margin-bottom: 0px;
+}
+.showCaseRatings {
+  height: 15px;
+  width: 70px;
+  margin-left: 19px;
+  margin-top: 5px;
+  vertical-align: top;
+}
+.ratingText {
+  display: inline-block;
+  vertical-align: top;
+  margin: 5px 0px;
+}
+.amountText {
+  margin: 0px 20px;
+  font-weight: bold;
+}
+.inputAmount {
+  width: 40px;
+  border-radius: 5px;
+  border: none;
+  background-color: rgb(238, 230, 230);
+  margin: 10px 22px;
+  display: block;
+}
+.addToButton {
+  margin-left: 20px;
+  margin-top: 30px;
+  background-color: rgb(231, 195, 127);
+  padding: 10px 30px;
+  border-radius: 60px;
+  border: none;
+}
+.amazonLogo {
+  height: 30px;
+  width: 80px;
+  margin-left: 28px;
+
+  margin-top: 8px;
+}
+.cartQuantity {
+  margin-left: 25px;
+  color: white;
+}
+.cart-icon {
+  width: 50px;
+}
